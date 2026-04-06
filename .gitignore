@@ -1,0 +1,10 @@
+node_modules
+logs
+.env
+/public
+.DS_Store
+/dist
+
+
+
+*.zip
